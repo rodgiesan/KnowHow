@@ -22,7 +22,7 @@ const json = (body: unknown, status = 200) =>
 const admin = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!, {
   auth: { persistSession: false },
 });
-const SUBJECT = 'https://knowhow-eight.vercel.app';
+const SUBJECT = 'https://knowhow-nine.vercel.app';
 
 type Config = { vapid_public: string | null; vapid_private: string | null; hook_secret: string | null };
 
